@@ -2,21 +2,21 @@
 
 ### Jack o' Lighter:
 <p><a href="https://imgur.com/Y5BUu9P"><img src="https://i.imgur.com/Y5BUu9P.png" title="source: imgur.com" /></a></p>
-Acts as an earlygame flamethrower, shooting a short-ranged trail of fire. Crafted with X pumpkins, X wood, and illegal gun parts.
+Acts as an earlygame flamethrower, shooting a short-ranged trail of fire. Crafted with 30 pumpkins, 16 wood, and illegal gun parts.
 
 ### Constellation:
 <p><a href="https://imgur.com/DnJwrVb"><img src="https://i.imgur.com/DnJwrVb.png" title="source: imgur.com" /></a></p>
 Shoots a long-ranged trail of stardust. Consumes fallen stars as ammo, but can remain viable throughout the beginning of hardmode.
-Crafted with X meteor bars and X fallen stars.
+Crafted with 16 meteor bars and 8 fallen stars.
 
 ### Fossil Fuel:
 <p><a href="https://imgur.com/eeRa9A2"><img src="https://i.imgur.com/eeRa9A2.png" title="source: imgur.com" /></a></p>
 Shoots a shotgun spread of fire trails.
-Crafted with X sturdy fossils and X amber.
+Crafted with 16 sturdy fossils and 4 amber.
 
 ### Welding Torch:
 <p><a href="https://imgur.com/aQudVwe"><img src="https://i.imgur.com/aQudVwe.png" title="source: imgur.com" /></a></p>
-Shoots a short-ranged trail of fire that's compensated for by its damage.
+Shoots a short-ranged trail of fire that's compensated for by its damage. Crafted with 12 hellstone bars and 30 wire.
 
 # Hardmode:
 ### Clinger's Breath:
