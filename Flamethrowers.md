@@ -1,4 +1,4 @@
-## Pre-Hardmode:
+# Pre-Hardmode:
 **Jack o' Lighter:**
 Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
 Crafted with X pumpkins, X wood, and illegal gun parts.
@@ -16,7 +16,7 @@ Shoots a short-ranged trail of fire that's compensated for by its damage.
 
 
 
-## Hardmode:
+# Hardmode:
 **Clinger's Breath:**
 Shoots a trail of cursed flames.
 Crafted with X rotten chunks, X cursed flames, and X souls of night. 
