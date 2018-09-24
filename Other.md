@@ -1,4 +1,4 @@
-# Utility
+# Utility Guns
 ### Airbuster
 <a href="https://imgur.com/z4Q0Jef"><img src="https://i.imgur.com/z4Q0Jef.png" title="source: imgur.com" /></a>
 * 2 damage, insane knockback, extremely slow speed
@@ -23,7 +23,7 @@
 * Rapidly shoots oil at enemies, making them take more damage from fire. Consumes no ammo.
 * Crafted with 50 empty bullets and an oiler.
 
-# Cinder
+# Cinder Guns
 ### Cocktail Cremator:
 <a href="https://imgur.com/fw8JXBf"><img src="https://i.imgur.com/fw8JXBf.png" title="source: imgur.com" /></a>
 * 14 damage, no knockback, average speed
