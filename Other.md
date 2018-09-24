@@ -13,13 +13,13 @@
 ### Oiler:
 <a href="https://imgur.com/AOSyw7l"><img src="https://i.imgur.com/AOSyw7l.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
-* Shoots oil at enemies, which makes them take more damage from fire.
+* Shoots oil at enemies, making them take more damage from fire.
 * Bought from the mechanic for 8g.
 
 ### Oiler II:
 <a href="https://imgur.com/svmGwTs"><img src="https://i.imgur.com/svmGwTs.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
-* Shoots oil at enemies, which makes them take more damage from fire.
+* Rapidly shoots oil at enemies, making them take more damage from fire.
 * Crafted with 50 empty bullets and an oiler.
 
 ### Cocktail Cremator:
@@ -41,7 +41,7 @@
 * Crafted with X titanium bars.
 
 ### Greco Roaster:
-[img]https://i.imgur.com/KicS9uJ.png[/img]
+<a href="https://imgur.com/KicS9uJ"><img src="https://i.imgur.com/KicS9uJ.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
 * Fires a shotgun burst of cinders that linger on the ground.
 * Crafted with X spooky wood.
