@@ -1,14 +1,9 @@
+# Utility
 ### Airbuster
 <a href="https://imgur.com/z4Q0Jef"><img src="https://i.imgur.com/z4Q0Jef.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
 * Creates a burst of air that knocks back enemies
 * Crafted with X wood, X iron/lead bars, and X empty bottles
-
-### Airbuster II
-<a href="https://imgur.com/2XqaOOY"><img src="https://i.imgur.com/2XqaOOY.png" title="source: imgur.com" /></a>
-* 12 damage, no knockback, average speed
-* Creates a large burst of air that knocks back enemies
-* Crafted with 50 empty bullets and an airbuster
 
 ### Oiler:
 <a href="https://imgur.com/AOSyw7l"><img src="https://i.imgur.com/AOSyw7l.png" title="source: imgur.com" /></a>
@@ -16,12 +11,19 @@
 * Shoots oil at enemies, making them take more damage from fire.
 * Bought from the mechanic for 8g.
 
+### Airbuster II
+<a href="https://imgur.com/2XqaOOY"><img src="https://i.imgur.com/2XqaOOY.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Creates a large burst of air that knocks back enemies
+* Crafted with 50 empty bullets and an airbuster
+
 ### Oiler II:
 <a href="https://imgur.com/svmGwTs"><img src="https://i.imgur.com/svmGwTs.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
 * Rapidly shoots oil at enemies, making them take more damage from fire.
 * Crafted with 50 empty bullets and an oiler.
 
+# Cinder
 ### Cocktail Cremator:
 <a href="https://imgur.com/fw8JXBf"><img src="https://i.imgur.com/fw8JXBf.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
