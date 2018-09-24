@@ -15,6 +15,7 @@ Crafted with X sturdy fossils and X amber.
 Shoots a short-ranged trail of fire that's compensated for by its damage.
 
 
+
 ## Hardmode:
 ### Clinger's Breath:
 Shoots a trail of cursed flames.
