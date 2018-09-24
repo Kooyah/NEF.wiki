@@ -1,7 +1,7 @@
 # Pre-Hardmode:
 **Jack o' Lighter:**
-Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
-Crafted with X pumpkins, X wood, and illegal gun parts.
+<p>Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.</p>
+<p>Crafted with X pumpkins, X wood, and illegal gun parts.</p>
 
 **Constellation:**
 Shoots a long-ranged trail of stardust. Consumes fallen stars as ammo, but can remain viable throughout the beginning of hardmode.
