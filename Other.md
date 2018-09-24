@@ -1,0 +1,47 @@
+### Airbuster
+<a href="https://imgur.com/z4Q0Jef"><img src="https://i.imgur.com/z4Q0Jef.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Creates a burst of air that knocks back enemies
+* Crafted with X wood, X iron/lead bars, and X empty bottles
+
+### Airbuster II
+<a href="https://imgur.com/2XqaOOY"><img src="https://i.imgur.com/2XqaOOY.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Creates a large burst of air that knocks back enemies
+* Crafted with 50 empty bullets and an airbuster
+
+### Oiler:
+<a href="https://imgur.com/AOSyw7l"><img src="https://i.imgur.com/AOSyw7l.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Shoots oil at enemies, which makes them take more damage from fire.
+* Bought from the mechanic for 8g.
+
+### Oiler II:
+<a href="https://imgur.com/svmGwTs"><img src="https://i.imgur.com/svmGwTs.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Shoots oil at enemies, which makes them take more damage from fire.
+* Crafted with 50 empty bullets and an oiler.
+
+### Cocktail Cremator:
+<a href="https://imgur.com/fw8JXBf"><img src="https://i.imgur.com/fw8JXBf.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Shoots burning cinders that linger on the ground.
+* Crafted with X molotov cocktails and X copper/tin bars.
+
+### Adamantite Flameburst:
+<a href="https://imgur.com/SLpbXww"><img src="https://i.imgur.com/SLpbXww.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Rapidly shoots burning cinders that linger on the ground.
+* Crafted with X adamantite bars.
+
+### Titanium Flameburst:
+<a href="https://imgur.com/0ausea5"><img src="https://i.imgur.com/0ausea5.png" title="source: imgur.com" /></a>
+* 12 damage, no knockback, average speed
+* Rapidly shoots burning cinders that linger on the ground.
+* Crafted with X titanium bars.
+
+### Greco Roaster:
+[img]https://i.imgur.com/KicS9uJ.png[/img]
+* 12 damage, no knockback, average speed
+* Fires a shotgun burst of cinders that linger on the ground.
+* Crafted with X spooky wood.
