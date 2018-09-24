@@ -1,20 +1,19 @@
 # Pre-Hardmode:
-<p> </p>
-**Jack o' Lighter:**
+
+### Jack o' Lighter:
 Acts as an earlygame flamethrower, shooting a short-ranged trail of fire. Crafted with X pumpkins, X wood, and illegal gun parts.
-<p> </p>
-**Constellation:**
+
+### Constellation:
 Shoots a long-ranged trail of stardust. Consumes fallen stars as ammo, but can remain viable throughout the beginning of hardmode.
 Crafted with X meteor bars and X fallen stars.
-<p> </p>
-**Fossil Fuel:**
+
+### Fossil Fuel:
 Shoots a shotgun spread of fire trails.
 Crafted with X sturdy fossils and X amber.
-<p> </p>
-**Welding Torch:**
+
+### Welding Torch:
 Shoots a short-ranged trail of fire that's compensated for by its damage.
-<p> </p>
-<p> </p>
+
 # Hardmode:
 **Clinger's Breath:**
 Shoots a trail of cursed flames.
