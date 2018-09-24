@@ -50,8 +50,7 @@
 
 # Miscellaneous:
 ### Incendiary Clothes:
-<a href="https://imgur.com/eNsIXm0"><img src="https://i.imgur.com/eNsIXm0.png" title="source: imgur.com" /></a> <a href="https://imgur.com/k3MjX8k"><img src="https://i.imgur.com/k3MjX8k.png" title="source: imgur.com" /></a> <a href="https://imgur.com/EABUpCD"><img src="https://i.imgur.com/EABUpCD.png" title="source: imgur.com" /></a>
-<a href="https://imgur.com/eNsIXm0"><img src="https://i.imgur.com/eNsIXm0.png" title="source: imgur.com" /></a> <a href="https://imgur.com/ysW2v59"><img src="https://i.imgur.com/ysW2v59.png" title="source: imgur.com" /></a> <a href="https://imgur.com/eEJlkdv"><img src="https://i.imgur.com/eEJlkdv.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/rwH84yT"><img src="https://i.imgur.com/rwH84yT.png" title="source: imgur.com" /></a>
 * Vanity Armor
 * Bought from the Demolitionist for 5 gold apiece.
 * Color sold depends on your world evil.
