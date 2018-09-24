@@ -2,7 +2,6 @@
 
 ### Jack o' Lighter:
 <p><a href="https://imgur.com/Y5BUu9P"><img src="https://i.imgur.com/Y5BUu9P.png" title="source: imgur.com" /></a></p>
-*
 * Acts as an earlygame flamethrower, shooting a short-ranged trail of fire. 
 * Crafted with 30 pumpkins, 16 wood, and illegal gun parts.
 
