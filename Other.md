@@ -3,7 +3,7 @@
 <a href="https://imgur.com/z4Q0Jef"><img src="https://i.imgur.com/z4Q0Jef.png" title="source: imgur.com" /></a>
 * 2 damage, insane knockback, extremely slow speed
 * Creates a burst of air that knocks back enemies. Consumes no ammo.
-* Crafted with 12 iron/lead bars, 10 wood, and 6 empty bottles.
+* Crafted with 10 iron/lead bars, 10 wood, and 6 empty bottles.
 
 ### Oiler:
 <a href="https://imgur.com/AOSyw7l"><img src="https://i.imgur.com/AOSyw7l.png" title="source: imgur.com" /></a>
