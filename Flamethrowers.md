@@ -1,9 +1,20 @@
 # Pre-Hardmode:
+### Gold Slinger:
+<a href="https://imgur.com/wRiHxXg"><img src="https://i.imgur.com/wRiHxXg.png" title="source: imgur.com" /></a>
+* 18 damage, no knockback, fast speed
+* Acts as an earlygame flamethrower, shooting a very short-ranged trail of fire.
+* Crafted with 15 gold bars and 5 torches.
+
+### Platinum Slinger:
+<a href="https://imgur.com/bpB2Tm5"><img src="https://i.imgur.com/bpB2Tm5.png" title="source: imgur.com" /></a>
+* 24 damage, no knockback, fast speed
+* Acts as an earlygame flamethrower, shooting a very short-ranged trail of fire.
+* Crafted with 15 gold bars and 5 torches.
 
 ### Jack o' Lighter:
 <a href="https://imgur.com/Y5BUu9P"><img src="https://i.imgur.com/Y5BUu9P.png" title="source: imgur.com" /></a>
 * 12 damage, no knockback, average speed
-* Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
+* More efficient than the gold and platinum slingers, with greater range.
 * Crafted with 30 pumpkins, 16 wood, and illegal gun parts.
 
 ### Constellation:
@@ -54,6 +65,12 @@
 * 52 damage, no knockback, average speed
 * Spews a cone of toxic gas, which confuses and poisons enemies.
 * Dropped by Plantera with a 28.5% chance.
+
+### Pulse Thrower:
+<a href="https://imgur.com/KyZXxxf"><img src="https://i.imgur.com/KyZXxxf.png" title="source: imgur.com" /></a>
+* 47 damage, no knockback, average speed
+* Shoots a rapid stream of energy waves, consuming no ammo.
+* Purchased from the Travelling Merchant for 45 gold after defeating Plantera.
 
 ### Napalm Blaster:
 <a href="https://imgur.com/MHetFLf"><img src="https://i.imgur.com/MHetFLf.png" title="source: imgur.com" /></a>
