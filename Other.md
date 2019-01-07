@@ -52,5 +52,5 @@
 ### Incendiary Clothes:
 <a href="https://imgur.com/rwH84yT"><img src="https://i.imgur.com/rwH84yT.png" title="source: imgur.com" /></a>
 * Vanity Armor
-* Bought from the Demolitionist for 5 gold apiece.
+* Bought from the Demolitionist in hardmode for 5 gold apiece.
 * Color sold depends on your world evil.
