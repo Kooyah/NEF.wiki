@@ -3,13 +3,13 @@
 <a href="https://imgur.com/z4Q0Jef"><img src="https://i.imgur.com/z4Q0Jef.png" title="source: imgur.com" /></a>
 * 2 damage, insane knockback, extremely slow speed
 * Creates a burst of air that knocks back enemies. Consumes no ammo.
-* Crafted with X wood, X iron/lead bars, and X empty bottles.
+* Crafted with 12 iron/lead bars, 10 wood, and 6 empty bottles.
 
 ### Oiler:
 <a href="https://imgur.com/AOSyw7l"><img src="https://i.imgur.com/AOSyw7l.png" title="source: imgur.com" /></a>
 * 4 damage, no knockback, extremely slow speed
 * Shoots oil at enemies, making them take more damage from fire. Consumes no ammo.
-* Bought from the mechanic for 8g.
+* Bought from the mechanic for 8 gold.
 
 ### Airbuster II
 <a href="https://imgur.com/2XqaOOY"><img src="https://i.imgur.com/2XqaOOY.png" title="source: imgur.com" /></a>
