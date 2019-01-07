@@ -37,7 +37,7 @@
 * Crafted with 12 adamantite bars.
 
 ### Titanium Flameburst:
-<a href="https://imgur.com/0ausea5"><img src="https://i.imgur.com/0ausea5.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/5uAtXYX"><img src="https://i.imgur.com/5uAtXYX.png" title="source: imgur.com" /></a>
 * 47 damage, no knockback, average speed
 * Rapidly shoots burning cinders that linger on the ground. Consumes gel as ammo.
 * Crafted with 13 titanium bars.
