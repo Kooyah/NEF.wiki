@@ -2,14 +2,14 @@
 ### Gold Slinger:
 <a href="https://imgur.com/wRiHxXg"><img src="https://i.imgur.com/wRiHxXg.png" title="source: imgur.com" /></a>
 * 18 damage, no knockback, fast speed
-* Acts as an earlygame flamethrower, shooting a very short-ranged trail of fire.
+* Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
 * Crafted with 12 gold bars and 6 torches.
 
 ### Platinum Slinger:
 <a href="https://imgur.com/bpB2Tm5"><img src="https://i.imgur.com/bpB2Tm5.png" title="source: imgur.com" /></a>
 * 24 damage, no knockback, fast speed
-* Acts as an earlygame flamethrower, shooting a very short-ranged trail of fire.
-* Crafted with 12 gold bars and 6 torches.
+* Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
+* Crafted with 12 platinum bars and 6 torches.
 
 ### Jack o' Lighter:
 <a href="https://imgur.com/Y5BUu9P"><img src="https://i.imgur.com/Y5BUu9P.png" title="source: imgur.com" /></a>
