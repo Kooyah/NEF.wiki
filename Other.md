@@ -28,25 +28,25 @@
 <a href="https://imgur.com/fw8JXBf"><img src="https://i.imgur.com/fw8JXBf.png" title="source: imgur.com" /></a>
 * 14 damage, no knockback, average speed
 * Shoots burning cinders that linger on the ground. Consumes gel as ammo.
-* Crafted with X molotov cocktails and X copper/tin bars.
+* Crafted with 30 molotov cocktails and 12 copper/tin bars.
 
 ### Adamantite Flameburst:
 <a href="https://imgur.com/SLpbXww"><img src="https://i.imgur.com/SLpbXww.png" title="source: imgur.com" /></a>
 * 44 damage, no knockback, average speed
 * Rapidly shoots burning cinders that linger on the ground. Consumes gel as ammo.
-* Crafted with X adamantite bars.
+* Crafted with 12 adamantite bars.
 
 ### Titanium Flameburst:
 <a href="https://imgur.com/0ausea5"><img src="https://i.imgur.com/0ausea5.png" title="source: imgur.com" /></a>
 * 47 damage, no knockback, average speed
 * Rapidly shoots burning cinders that linger on the ground. Consumes gel as ammo.
-* Crafted with X titanium bars.
+* Crafted with 13 titanium bars.
 
 ### Greco Roaster:
 <a href="https://imgur.com/KicS9uJ"><img src="https://i.imgur.com/KicS9uJ.png" title="source: imgur.com" /></a>
 * 108 damage, very strong knockback, very fast speed
 * Fires a shotgun burst of cinders that linger on the ground. Consumes gel as ammo.
-* Crafted with X spooky wood.
+* Crafted with 200 spooky wood.
 
 # Miscellaneous:
 ### Incendiary Clothes:
