@@ -1,13 +1,13 @@
 # Pre-Hardmode:
 ### Gold Slinger:
 <a href="https://imgur.com/oyz45Aa"><img src="https://i.imgur.com/oyz45Aa.png" title="source: imgur.com" /></a>
-* 18 damage, no knockback, fast speed
+* 16 damage, no knockback, fast speed
 * Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
 * Crafted with 12 gold bars and 6 torches.
 
 ### Platinum Slinger:
 <a href="https://imgur.com/9say8Zg"><img src="https://i.imgur.com/9say8Zg.png" title="source: imgur.com" /></a>
-* 24 damage, no knockback, fast speed
+* 18 damage, no knockback, fast speed
 * Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
 * Crafted with 12 platinum bars and 6 torches.
 
@@ -68,7 +68,7 @@
 
 ### Pulse Thrower:
 <a href="https://imgur.com/LnavI0t"><img src="https://i.imgur.com/LnavI0t.png" title="source: imgur.com" /></a>
-* 47 damage, no knockback, average speed
+* 47 damage, no knockback, insanely fast speed
 * Shoots a rapid stream of energy waves, consuming no ammo.
 * Purchased from the Travelling Merchant for 45 gold after defeating Plantera.
 
