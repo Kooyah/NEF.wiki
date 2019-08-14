@@ -7,7 +7,7 @@
 
 ### Oiler:
 <a href="https://imgur.com/vJsrVX9"><img src="https://i.imgur.com/vJsrVX9.png" title="source: imgur.com" /></a>
-* 4 damage, no knockback, extremely slow speed
+* 4 damage, no knockback, slow speed
 * Shoots oil at enemies, making them take more damage from fire. Consumes no ammo.
 * Bought from the mechanic for 8 gold.
 
@@ -19,7 +19,7 @@
 
 ### Oiler II:
 <a href="https://imgur.com/3aPCAsB"><img src="https://i.imgur.com/3aPCAsB.png" title="source: imgur.com" /></a>
-* 12 damage, weak knockback, extremely slow speed
+* 12 damage, weak knockback, slow speed
 * Rapidly shoots oil at enemies, making them take more damage from fire. Consumes no ammo.
 * Crafted with 50 empty bullets and an oiler.
 
