@@ -1,6 +1,6 @@
 # Pre-Hardmode:
 ### Gold Slinger:
-<a href="https://imgur.com/wRiHxXg"><img src="https://i.imgur.com/wRiHxXg.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/7VrnslY"><img src="https://imgur.com/7VrnslY" title="source: imgur.com" /></a>
 * 18 damage, no knockback, fast speed
 * Acts as an earlygame flamethrower, shooting a short-ranged trail of fire.
 * Crafted with 12 gold bars and 6 torches.
